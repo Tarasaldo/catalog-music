@@ -1,0 +1,107 @@
+[
+  {
+    "artist": "Океан Ельзи",
+    "title": "Земля",
+    "genre": "Рок",
+    "year": 2013,
+    "rating": 9
+  },
+  {
+    "artist": "Go_A",
+    "title": "Орбіта",
+    "genre": "Електро-фолк",
+    "year": 2023,
+    "rating": null
+  },
+  {
+    "artist": "Океан Ельзи",
+    "title": "Без меж",
+    "genre": "Рок",
+    "year": 2017,
+    "rating": 8
+  },
+  {
+    "artist": "ТНМК",
+    "title": "Знову, доброго ранку",
+    "genre": "Хіп-хоп",
+    "year": 2001,
+    "rating": 7
+  },
+  {
+    "artist": "Kalush",
+    "title": "Стефанія",
+    "genre": "Хіп-хоп",
+    "year": 2022,
+    "rating": 10
+  },
+  {
+    "artist": "Жадан і Собаки",
+    "title": "Воробʼїний рок",
+    "genre": "Панк-рок",
+    "year": 2015,
+    "rating": 6
+  },
+  {
+    "artist": "Тіна Кароль",
+    "title": "Сонце",
+    "genre": "Поп",
+    "year": 2011,
+    "rating": null
+  },
+  {
+    "artist": "ДахаБраха",
+    "title": "Шлях",
+    "genre": "Етно",
+    "year": 2016,
+    "rating": 9
+  },
+  {
+    "artist": "Antytila",
+    "title": "Цинамон",
+    "genre": "Альтернативний рок",
+    "year": 2018,
+    "rating": 8
+  },
+  {
+    "artist": "Onuka",
+    "title": "Vidlik",
+    "genre": "Електроніка",
+    "year": 2014,
+    "rating": null
+  },
+  {
+    "artist": "Pianoboy",
+    "title": "Лісова пісня",
+    "genre": "Поп-рок",
+    "year": 2005,
+    "rating": 7
+  },
+  {
+    "artist": "Скрябін",
+    "title": "Файна Юкрайна",
+    "genre": "Рок",
+    "year": 2003,
+    "rating": 9
+  },
+  {
+    "artist": "Курган і Агрегат",
+    "title": "Жлобологія",
+    "genre": "Рок",
+    "year": 2010,
+    "rating": 6
+  },
+  {
+    "artist": "Jerry Heil",
+    "title": "Психологія",
+    "genre": "Поп",
+    "year": 2023,
+    "rating": null
+  },
+  {
+    "artist": "Hardkiss",
+    "title": "Файна",
+    "genre": "Поп-рок",
+    "year": 2017,
+    "rating": 7
+  }
+]
